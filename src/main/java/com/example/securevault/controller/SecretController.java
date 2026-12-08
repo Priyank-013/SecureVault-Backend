@@ -28,8 +28,13 @@ public class SecretController {
         return "Secret deleted";
     }
     @GetMapping
-    public List<SecretResponse> getAllSecrets(HttpServletRequest request) throws Exception {
-        return secretService.getAllSecrets(request);
+    public List<SecretResponse> getAllSecrets() {
+        return secretService.getAllSecrets();
+    }
+
+    @GetMapping("/{id}/reveal")
+    public SecretResponse reveal(@PathVariable Long id, HttpServletRequest request) throws Exception {
+        return secretService.revealSecret(id, request);
     }
 
     @GetMapping("/{id}/logs")

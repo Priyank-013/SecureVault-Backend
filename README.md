@@ -13,6 +13,7 @@ Backend services for SecureVault, a developer secrets manager that lets users se
 - Global exception handling with meaningful HTTP status codes
 - REST API endpoints for full secret lifecycle management
 - Unit tests with JUnit 5 and Mockito (rate-limiting filter returns HTTP 429 after 100 requests)
+- Dockerized setup: multi-stage Dockerfile and Docker Compose for Spring Boot, MySQL and Redis, with health checks, named volumes and env-based secrets (one-command startup)
 
 ## Tech Stack
 
